@@ -34,3 +34,14 @@ class Tests(unittest.TestCase):
     def test_options_off(self):
         r=app.test_client().post('/process',data={'file':(BytesIO(b'id\n 1\n 1'),'demo.csv')})
         self.assertEqual(r.json['after'],[[' 1'],[' 1']])
+
+    def test_preview_limit_does_not_truncate_export(self):
+        raw = ('id\n' + ''.join(f'row-{i:03d}\n' for i in range(1,111))).encode()
+        preview = post(raw).json
+        for mode in ('before', 'after'):
+            self.assertEqual(len(preview[mode]), 100)
+            last = preview['views'][mode][-1]
+            self.assertIn('row-100', last)
+            self.assertNotIn('row-101', last)
+        sheet = load_workbook(BytesIO(post(raw, download='1').data)).active
+        self.assertEqual(sheet['A111'].value, 'row-110')
