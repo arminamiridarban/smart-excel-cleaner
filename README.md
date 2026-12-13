@@ -1,30 +1,61 @@
 # Smart Excel Cleaner
 
-A local Flask app for reviewing and cleaning flat tables before exporting a two-sheet Excel workbook. Uses pandas for duplicate detection and openpyxl for Excel I/O. All demo records are fictional.
+[![Tests](https://github.com/arminamiridarban/smart-excel-cleaner/actions/workflows/tests.yml/badge.svg)](https://github.com/arminamiridarban/smart-excel-cleaner/actions/workflows/tests.yml)
 
-![Original orders](portfolio/before.png)
-![Cleaned orders](portfolio/after.png)
+Clean an Excel or CSV export on your computer. Compare the original rows with the cleaned data, then download a new workbook with a separate quality report. The original file stays untouched.
 
-## Run
+## Try the order cleanup
 
-Use Python 3.11–3.13. On macOS, double-click Start.command or run `bash Start.command` in the project directory. It opens a browser on a free loopback port. First setup may need internet access to install packages. Stop with Control-C in Terminal.
+Launch the app and choose **Try sample orders**. This demo uses fictional orders with inconsistent dates, repeated records and missing cities.
+
+| Result | Count |
+| --- | ---: |
+| Input orders | 128 |
+| Duplicate rows removed | 8 |
+| Orders retained | 120 |
+| Cells trimmed before deduplication | 32 |
+| Dates standardized before deduplication | 88 |
+| Missing cells left for review | 7 |
+
+[Sample CSV](static/orders.csv) · [Sample Excel file](orders.xlsx) · [Cleaned workbook and report](portfolio/cleaned.xlsx)
+
+![Original orders with duplicate rows highlighted](portfolio/before.png)
+![Cleaned orders with missing cities flagged](portfolio/after.png)
+
+## Run locally
+
+Use Python 3.11–3.13. On macOS, run `bash Start.command` in the project directory. This opens a local browser tab. First setup may need internet access to install packages. Stop with Control-C in Terminal.
 
 For manual setup on macOS or Linux:
 
-```sh
+~~~sh
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m unittest -v
 python launch.py
-```
+~~~
 
-Choose **Try sample orders** or drop orders.xlsx onto the page. Compare Before and After, then download the workbook. The Report tab lists counts, duplicate record positions and blank counts by column. See portfolio/cleaned.xlsx for an example. Run python showcase.py to refresh the SVG views and sample export.
+Choose **Try sample orders** or drop orders.xlsx onto the page. Compare Before and After, then download the workbook. The Report tab lists counts, duplicate record positions and blank counts by column.
 
 ## Rules and limits
 
-- Trusted local data only. No external API or database. Keep the original file. This is a local development app, not a hosted multi-user service.
-- UTF-8 comma-separated CSV or first worksheet of XLSX with a single unique header row. Blank CSV lines are skipped. Maximum 5 MB upload, 25 MB expanded workbook, 10,000 data rows, 100 columns and 250,000 cells. Preview shows up to 100 rows and six columns with long values abbreviated.
-- Removes outer whitespace and keeps the first occurrence of each matching full row after normalization. Date columns need the word Date separated by spaces, underscores or hyphens. Supports year-first dates, English abbreviated months and slash or dash numeric dates. Choose day/month order for ambiguous entries. Normalized dates export as ISO text. Empty values are never guessed.
-- Outputs a new values-only workbook. Formatting, extra sheets, charts, and Excel display masks are not copied. Use text for identifiers with leading zeros. Formula and error cells in XLSX must be converted to values first. CSV values remain text.
-- Counts for dates and spacing refer to the input before deduplication. Blank counts refer to retained rows.
+- Use trusted local files. The app runs on the loopback interface and uses no external data service. Keep the original file.
+- Upload a UTF-8 comma-separated CSV or an XLSX workbook with unique headers. Only the first sheet is read. Blank CSV lines are skipped.
+- Limits are 5 MB per upload, 25 MB per expanded workbook, 10,000 data rows, 100 columns and 250,000 cells. Previews show the first 100 rows and six columns. Export includes all retained rows and columns.
+- Trimming removes outer whitespace. Duplicate detection keeps the first matching full row after normalization.
+- Date columns need the word Date separated by spaces, underscores or hyphens. Supports year-first dates, English abbreviated months and slash or dash numeric dates. Choose day or month first to resolve ambiguous dates. Normalized dates export as ISO text. Empty values stay blank.
+- The new workbook contains values only. Formatting, extra sheets, charts and display masks are not copied. Use text for identifiers with leading zeros. Convert formulas and errors to values before importing. CSV values stay text.
+
+## Development and testing
+
+Flask handles uploads, pandas detects duplicates and openpyxl creates the workbook. The browser interface uses plain JavaScript.
+
+~~~sh
+python -m unittest -v
+# Optional browser test
+python -m pip install playwright
+python -m playwright install chromium
+python browser_check.py
+~~~
+
+The browser test loads the sample, captures both views and checks the downloaded Excel file. [GitHub Actions](https://github.com/arminamiridarban/smart-excel-cleaner/actions/workflows/tests.yml) runs the tests on pushes and pull requests. Open a successful run and download **app-screenshots** under Artifacts for the full browser views.
