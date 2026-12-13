@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Excel Cleaner</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#192842;font:15px/1.5 system-ui}main,nav{max-width:1180px;width:94%;margin:auto}header{background:#152741;color:white}nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{padding:18px 0;font-size:19px}small{font-size:13px;color:#68778b}nav small{color:#8de8cb}h1{font-size:34px;letter-spacing:-1px;margin:32px 0 0}p{margin:6px 0 20px;color:#54647a}section{border:1px solid #dfe5ec;border-radius:16px;background:white;padding:22px;margin:18px 0}button,select,input{font:inherit;accent-color:#007c68}button,select{border:1px solid #d9e2ec;padding:10px 15px;border-radius:9px;color:#1f3656;background:white;cursor:pointer;font-weight:600}button:hover{background:#edf5f5}button.active,.primary{background:#007662;color:white}button:disabled{opacity:.5}#drop{background:#ecf8f6;padding:32px 16px;text-align:center;border:1px dashed #6ebcaf;border-radius:12px}label{white-space:nowrap}#rules{margin-top:20px;justify-content:flex-start;gap:22px}#chart{overflow:auto}#chart svg{width:100%;min-width:860px;display:block}#msg{color:#9e3f19}a{color:#007662}footer{margin-bottom:40px}input[type=checkbox]{width:17px;height:17px;vertical-align:middle}#name{overflow-wrap:anywhere}
+</style>
+<header><nav><b>▦ &nbsp; Smart Excel Cleaner</b><small>● &nbsp; Local processing</small></nav></header>
+<main><h1>Clean your spreadsheet</h1><p>Review changes before exporting. Your original stays intact.</p>
+<section><div id="drop"><strong id="name">Drop a CSV or XLSX file here</strong><br><br><input hidden type="file" id="file" accept=".xlsx,.csv"><button class="primary" id="choose">Choose file</button> <button id="sample">Try sample orders</button></div>
+<div class="bar" id="rules"><label><input id="trim" type="checkbox" checked> Trim spaces</label><label><input id="dedup" type="checkbox" checked> Remove duplicate rows</label><label><input id="dates" type="checkbox" checked> Standardize dates</label>
+<select id="order" aria-label="Source date format"><option value="auto">Keep ambiguous dates</option><option value="dmy">Day first</option><option value="mdy">Month first</option></select></div>
+<p><small>First sheet only · Plain values · UTF-8 comma-separated CSV · 5 MB maximum. Dates are normalized in columns with “date” as a separate word. Empty cells stay blank.</small></p>
+<div id="msg" role="status"></div></section>
+<section hidden id="results"><div class="bar"><div><button id="before">Before</button> <button id="after" class="active">After</button></div><button id="save" class="primary">Download Excel + report ↓</button></div>
+<div id="chart"></div><div class="bar"><button id="prev">Previous</button><small id="range"></small><button id="next">Next</button></div></section>
+<footer><a href="/static/orders.csv" download>Download sample CSV</a></footer></main>
+<script src="/static/main.js"></script></html>

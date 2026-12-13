@@ -1,0 +1,129 @@
+Order ID,Customer,City,Order date,Product,Status
+IT-8100,  Sofia Conti,Bari,2026-11-01,Desk lamp,Shipped
+IT-8101,Luca Moretti,Torino,02 Nov 2026,Oak tray,Pending
+IT-8101,Luca Moretti,Torino,02 Nov 2026,Oak tray,Pending
+IT-8102,Elena Riva,,03 Nov 2026,Linen throw,Delivered
+IT-8103,Marco Costa,Milano,2026-11-04,Ceramic mug,Shipped
+IT-8104,  Giulia Russo,Napoli,05 Nov 2026,Desk lamp,Pending
+IT-8105,Paolo Ferri,Bari,06 Nov 2026,Oak tray,Delivered
+IT-8106,Eva Marin,Torino,2026-11-07,Linen throw,Shipped
+IT-8107,Enzo Serra,Roma,08 Nov 2026,Ceramic mug,Pending
+IT-8108,  Sofia Conti,Milano,09 Nov 2026,Desk lamp,Delivered
+IT-8109,Luca Moretti,Napoli,2026-11-10,Oak tray,Shipped
+IT-8110,Elena Riva,Bari,11 Nov 2026,Linen throw,Pending
+IT-8111,Marco Costa,Torino,12 Nov 2026,Ceramic mug,Delivered
+IT-8112,  Giulia Russo,Roma,2026-11-13,Desk lamp,Shipped
+IT-8113,Paolo Ferri,Milano,14 Nov 2026,Oak tray,Pending
+IT-8114,Eva Marin,Napoli,15 Nov 2026,Linen throw,Delivered
+IT-8115,Enzo Serra,Bari,2026-11-16,Ceramic mug,Shipped
+IT-8116,  Sofia Conti,Torino,17 Nov 2026,Desk lamp,Pending
+IT-8116,  Sofia Conti,Torino,17 Nov 2026,Desk lamp,Pending
+IT-8117,Luca Moretti,Roma,18 Nov 2026,Oak tray,Delivered
+IT-8118,Elena Riva,Milano,2026-11-19,Linen throw,Shipped
+IT-8119,Marco Costa,Napoli,20 Nov 2026,Ceramic mug,Pending
+IT-8120,  Giulia Russo,Bari,21 Nov 2026,Desk lamp,Delivered
+IT-8121,Paolo Ferri,,2026-11-22,Oak tray,Shipped
+IT-8122,Eva Marin,Roma,23 Nov 2026,Linen throw,Pending
+IT-8123,Enzo Serra,Milano,24 Nov 2026,Ceramic mug,Delivered
+IT-8124,  Sofia Conti,Napoli,2026-11-25,Desk lamp,Shipped
+IT-8125,Luca Moretti,Bari,26 Nov 2026,Oak tray,Pending
+IT-8126,Elena Riva,Torino,27 Nov 2026,Linen throw,Delivered
+IT-8127,Marco Costa,Roma,2026-11-28,Ceramic mug,Shipped
+IT-8128,  Giulia Russo,Milano,01 Nov 2026,Desk lamp,Pending
+IT-8129,Paolo Ferri,Napoli,02 Nov 2026,Oak tray,Delivered
+IT-8130,Eva Marin,Bari,2026-11-03,Linen throw,Shipped
+IT-8131,Enzo Serra,Torino,04 Nov 2026,Ceramic mug,Pending
+IT-8131,Enzo Serra,Torino,04 Nov 2026,Ceramic mug,Pending
+IT-8132,  Sofia Conti,Roma,05 Nov 2026,Desk lamp,Delivered
+IT-8133,Luca Moretti,Milano,2026-11-06,Oak tray,Shipped
+IT-8134,Elena Riva,Napoli,07 Nov 2026,Linen throw,Pending
+IT-8135,Marco Costa,Bari,08 Nov 2026,Ceramic mug,Delivered
+IT-8136,  Giulia Russo,Torino,2026-11-09,Desk lamp,Shipped
+IT-8137,Paolo Ferri,Roma,10 Nov 2026,Oak tray,Pending
+IT-8138,Eva Marin,Milano,11 Nov 2026,Linen throw,Delivered
+IT-8139,Enzo Serra,Napoli,2026-11-12,Ceramic mug,Shipped
+IT-8140,  Sofia Conti,,13 Nov 2026,Desk lamp,Pending
+IT-8141,Luca Moretti,Torino,14 Nov 2026,Oak tray,Delivered
+IT-8142,Elena Riva,Roma,2026-11-15,Linen throw,Shipped
+IT-8143,Marco Costa,Milano,16 Nov 2026,Ceramic mug,Pending
+IT-8144,  Giulia Russo,Napoli,17 Nov 2026,Desk lamp,Delivered
+IT-8145,Paolo Ferri,Bari,2026-11-18,Oak tray,Shipped
+IT-8146,Eva Marin,Torino,19 Nov 2026,Linen throw,Pending
+IT-8146,Eva Marin,Torino,19 Nov 2026,Linen throw,Pending
+IT-8147,Enzo Serra,Roma,20 Nov 2026,Ceramic mug,Delivered
+IT-8148,  Sofia Conti,Milano,2026-11-21,Desk lamp,Shipped
+IT-8149,Luca Moretti,Napoli,22 Nov 2026,Oak tray,Pending
+IT-8150,Elena Riva,Bari,23 Nov 2026,Linen throw,Delivered
+IT-8151,Marco Costa,Torino,2026-11-24,Ceramic mug,Shipped
+IT-8152,  Giulia Russo,Roma,25 Nov 2026,Desk lamp,Pending
+IT-8153,Paolo Ferri,Milano,26 Nov 2026,Oak tray,Delivered
+IT-8154,Eva Marin,Napoli,2026-11-27,Linen throw,Shipped
+IT-8155,Enzo Serra,Bari,28 Nov 2026,Ceramic mug,Pending
+IT-8156,  Sofia Conti,Torino,01 Nov 2026,Desk lamp,Delivered
+IT-8157,Luca Moretti,Roma,2026-11-02,Oak tray,Shipped
+IT-8158,Elena Riva,Milano,03 Nov 2026,Linen throw,Pending
+IT-8159,Marco Costa,,04 Nov 2026,Ceramic mug,Delivered
+IT-8160,  Giulia Russo,Bari,2026-11-05,Desk lamp,Shipped
+IT-8161,Paolo Ferri,Torino,06 Nov 2026,Oak tray,Pending
+IT-8161,Paolo Ferri,Torino,06 Nov 2026,Oak tray,Pending
+IT-8162,Eva Marin,Roma,07 Nov 2026,Linen throw,Delivered
+IT-8163,Enzo Serra,Milano,2026-11-08,Ceramic mug,Shipped
+IT-8164,  Sofia Conti,Napoli,09 Nov 2026,Desk lamp,Pending
+IT-8165,Luca Moretti,Bari,10 Nov 2026,Oak tray,Delivered
+IT-8166,Elena Riva,Torino,2026-11-11,Linen throw,Shipped
+IT-8167,Marco Costa,Roma,12 Nov 2026,Ceramic mug,Pending
+IT-8168,  Giulia Russo,Milano,13 Nov 2026,Desk lamp,Delivered
+IT-8169,Paolo Ferri,Napoli,2026-11-14,Oak tray,Shipped
+IT-8170,Eva Marin,Bari,15 Nov 2026,Linen throw,Pending
+IT-8171,Enzo Serra,Torino,16 Nov 2026,Ceramic mug,Delivered
+IT-8172,  Sofia Conti,Roma,2026-11-17,Desk lamp,Shipped
+IT-8173,Luca Moretti,Milano,18 Nov 2026,Oak tray,Pending
+IT-8174,Elena Riva,Napoli,19 Nov 2026,Linen throw,Delivered
+IT-8175,Marco Costa,Bari,2026-11-20,Ceramic mug,Shipped
+IT-8176,  Giulia Russo,Torino,21 Nov 2026,Desk lamp,Pending
+IT-8176,  Giulia Russo,Torino,21 Nov 2026,Desk lamp,Pending
+IT-8177,Paolo Ferri,Roma,22 Nov 2026,Oak tray,Delivered
+IT-8178,Eva Marin,,2026-11-23,Linen throw,Shipped
+IT-8179,Enzo Serra,Napoli,24 Nov 2026,Ceramic mug,Pending
+IT-8180,  Sofia Conti,Bari,25 Nov 2026,Desk lamp,Delivered
+IT-8181,Luca Moretti,Torino,2026-11-26,Oak tray,Shipped
+IT-8182,Elena Riva,Roma,27 Nov 2026,Linen throw,Pending
+IT-8183,Marco Costa,Milano,28 Nov 2026,Ceramic mug,Delivered
+IT-8184,  Giulia Russo,Napoli,2026-11-01,Desk lamp,Shipped
+IT-8185,Paolo Ferri,Bari,02 Nov 2026,Oak tray,Pending
+IT-8186,Eva Marin,Torino,03 Nov 2026,Linen throw,Delivered
+IT-8187,Enzo Serra,Roma,2026-11-04,Ceramic mug,Shipped
+IT-8188,  Sofia Conti,Milano,05 Nov 2026,Desk lamp,Pending
+IT-8189,Luca Moretti,Napoli,06 Nov 2026,Oak tray,Delivered
+IT-8190,Elena Riva,Bari,2026-11-07,Linen throw,Shipped
+IT-8191,Marco Costa,Torino,08 Nov 2026,Ceramic mug,Pending
+IT-8191,Marco Costa,Torino,08 Nov 2026,Ceramic mug,Pending
+IT-8192,  Giulia Russo,Roma,09 Nov 2026,Desk lamp,Delivered
+IT-8193,Paolo Ferri,Milano,2026-11-10,Oak tray,Shipped
+IT-8194,Eva Marin,Napoli,11 Nov 2026,Linen throw,Pending
+IT-8195,Enzo Serra,Bari,12 Nov 2026,Ceramic mug,Delivered
+IT-8196,  Sofia Conti,Torino,2026-11-13,Desk lamp,Shipped
+IT-8197,Luca Moretti,,14 Nov 2026,Oak tray,Pending
+IT-8198,Elena Riva,Milano,15 Nov 2026,Linen throw,Delivered
+IT-8199,Marco Costa,Napoli,2026-11-16,Ceramic mug,Shipped
+IT-8200,  Giulia Russo,Bari,17 Nov 2026,Desk lamp,Pending
+IT-8201,Paolo Ferri,Torino,18 Nov 2026,Oak tray,Delivered
+IT-8202,Eva Marin,Roma,2026-11-19,Linen throw,Shipped
+IT-8203,Enzo Serra,Milano,20 Nov 2026,Ceramic mug,Pending
+IT-8204,  Sofia Conti,Napoli,21 Nov 2026,Desk lamp,Delivered
+IT-8205,Luca Moretti,Bari,2026-11-22,Oak tray,Shipped
+IT-8206,Elena Riva,Torino,23 Nov 2026,Linen throw,Pending
+IT-8206,Elena Riva,Torino,23 Nov 2026,Linen throw,Pending
+IT-8207,Marco Costa,Roma,24 Nov 2026,Ceramic mug,Delivered
+IT-8208,  Giulia Russo,Milano,2026-11-25,Desk lamp,Shipped
+IT-8209,Paolo Ferri,Napoli,26 Nov 2026,Oak tray,Pending
+IT-8210,Eva Marin,Bari,27 Nov 2026,Linen throw,Delivered
+IT-8211,Enzo Serra,Torino,2026-11-28,Ceramic mug,Shipped
+IT-8212,  Sofia Conti,Roma,01 Nov 2026,Desk lamp,Pending
+IT-8213,Luca Moretti,Milano,02 Nov 2026,Oak tray,Delivered
+IT-8214,Elena Riva,Napoli,2026-11-03,Linen throw,Shipped
+IT-8215,Marco Costa,Bari,04 Nov 2026,Ceramic mug,Pending
+IT-8216,  Giulia Russo,,05 Nov 2026,Desk lamp,Delivered
+IT-8217,Paolo Ferri,Roma,2026-11-06,Oak tray,Shipped
+IT-8218,Eva Marin,Milano,07 Nov 2026,Linen throw,Pending
+IT-8219,Enzo Serra,Napoli,08 Nov 2026,Ceramic mug,Delivered
