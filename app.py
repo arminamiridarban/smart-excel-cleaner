@@ -128,7 +128,7 @@ def process():
             report += [['Missing values by column','Count']]+[[h,sum(r[i]=='' for r in kept)] for i,h in enumerate(headers)]
             return send_file(workbook([('Clean data',[headers,*kept]),('Report',report)]),
                              download_name='cleaned.xlsx',as_attachment=True)
-        views={key:[view(headers,table,dup,stats,key=='after',i)
+        views={key:[view(headers,table[:100],dup,stats,key=='after',i)
                     for i in range(0,min(100,len(table)),8)]
                for key,table in [('before',rows),('after',kept)]}
         return dict(views=views,headers=headers,before=[[str(v) for v in r] for r in rows[:100]],
